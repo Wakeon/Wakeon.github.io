@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bgProg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1623"/>
+      <stop offset="100%" stop-color="#11263c"/>
+    </linearGradient>
+    <linearGradient id="blueBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#16a6de"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgProg)"/>
+  <!-- Ambient Glows -->
+  <circle cx="960" cy="180" r="240" fill="#16a6de" opacity="0.12"/>
+  <circle cx="200" cy="740" r="220" fill="#ff6538" opacity="0.10"/>
+  <circle cx="920" cy="720" r="180" fill="#207a35" opacity="0.10"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e3a5f" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+  </g>
+
+  <!-- IDE Window -->
+  <rect x="90" y="95" width="760" height="580" rx="18" fill="#0f2135" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="90" y="95" width="760" height="46" rx="18" fill="#162d47"/>
+  <rect x="90" y="125" width="760" height="16" fill="#162d47"/>
+  <circle cx="126" cy="118" r="7" fill="#ff6538"/>
+  <circle cx="150" cy="118" r="7" fill="#16a6de"/>
+  <circle cx="174" cy="118" r="7" fill="#207a35"/>
+  <text x="210" y="123" fill="#94a3b8" font-family="monospace" font-size="15">wlab-core / api-gateway / engine.ts</text>
+
+  <!-- Sidebar inside IDE -->
+  <rect x="90" y="141" width="175" height="534" fill="#0c1b2c"/>
+  <rect x="112" y="174" width="110" height="10" rx="5" fill="#16a6de" opacity="0.8"/>
+  <rect x="122" y="204" width="95" height="8" rx="4" fill="#64748b"/>
+  <rect x="122" y="228" width="115" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="122" y="252" width="85" height="8" rx="4" fill="#ff6538"/>
+  <rect x="122" y="276" width="105" height="8" rx="4" fill="#64748b"/>
+  <rect x="112" y="320" width="90" height="10" rx="5" fill="#207a35"/>
+  <rect x="122" y="348" width="110" height="8" rx="4" fill="#64748b"/>
+  <rect x="122" y="372" width="80" height="8" rx="4" fill="#64748b"/>
+
+  <!-- Code Lines -->
+  <g font-family="monospace" font-size="16">
+    <text x="295" y="190" fill="#64748b">01</text>
+    <text x="335" y="190" fill="#16a6de">import</text>
+    <text x="405" y="190" fill="#e2e8f0">{ createCluster, verifyZeroTrust }</text>
+    <text x="295" y="224" fill="#64748b">02</text>
+    <text x="335" y="224" fill="#ff6538">export async function</text>
+    <text x="550" y="224" fill="#38bdf8">deployService</text>
+    <text x="680" y="224" fill="#e2e8f0">(cfg) {</text>
+    <text x="295" y="258" fill="#64748b">03</text>
+    <text x="360" y="258" fill="#94a3b8">const mesh = await createCluster({</text>
+    <text x="295" y="292" fill="#64748b">04</text>
+    <text x="385" y="292" fill="#207a35">region:</text>
+    <text x="470" y="292" fill="#ff6538">'eu-west-primary'</text>
+    <text x="645" y="292" fill="#94a3b8">,</text>
+    <text x="295" y="326" fill="#64748b">05</text>
+    <text x="385" y="326" fill="#207a35">replicas:</text>
+    <text x="490" y="326" fill="#16a6de">6</text>
+    <text x="510" y="326" fill="#94a3b8">,</text>
+    <text x="295" y="360" fill="#64748b">06</text>
+    <text x="385" y="360" fill="#207a35">tlsMode:</text>
+    <text x="480" y="360" fill="#ff6538">'strict-mtls'</text>
+    <text x="295" y="394" fill="#64748b">07</text>
+    <text x="360" y="394" fill="#94a3b8">});</text>
+    <text x="295" y="428" fill="#64748b">08</text>
+    <text x="360" y="428" fill="#16a6de">return</text>
+    <text x="430" y="428" fill="#e2e8f0">verifyZeroTrust(mesh).status;</text>
+    <text x="295" y="462" fill="#64748b">09</text>
+    <text x="335" y="462" fill="#e2e8f0">}</text>
+  </g>
+
+  <!-- Terminal Drawer -->
+  <rect x="285" y="505" width="535" height="145" rx="10" fill="#09131e" stroke="#1e3a5f"/>
+  <text x="308" y="536" fill="#207a35" font-family="monospace" font-size="14">$ wlab build --production --verify</text>
+  <text x="308" y="566" fill="#16a6de" font-family="monospace" font-size="14">[OK] TypeScript compilation: 0 errors (142ms)</text>
+  <text x="308" y="594" fill="#38bdf8" font-family="monospace" font-size="14">[OK] Unit &amp; integration suite: 84/84 passed</text>
+  <text x="308" y="622" fill="#ff6538" font-family="monospace" font-size="14">[DEPLOY] Artifact signed &amp; pushed to cluster</text>
+
+  <!-- Floating Architecture Card -->
+  <rect x="740" y="210" width="370" height="585" rx="18" fill="#132942" stroke="#16a6de" stroke-width="2"/>
+  <text x="772" y="256" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="22">System Architecture</text>
+  <text x="772" y="284" fill="#94a3b8" font-family="monospace" font-size="13">MICROSERVICES / REST + GRAPHQL</text>
+
+  <!-- Nodes -->
+  <rect x="772" y="320" width="306" height="68" rx="12" fill="#0b1623" stroke="#16a6de" stroke-width="1.5"/>
+  <circle cx="804" cy="354" r="10" fill="#16a6de"/>
+  <text x="828" y="350" fill="#ffffff" font-family="sans-serif" font-weight="600" font-size="16">API Gateway &amp; Auth</text>
+  <text x="828" y="372" fill="#94a3b8" font-family="monospace" font-size="12">99.98% uptime • 18ms p95</text>
+
+  <line x1="925" y1="388" x2="925" y2="424" stroke="#16a6de" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="772" y="424" width="306" height="68" rx="12" fill="#0b1623" stroke="#ff6538" stroke-width="1.5"/>
+  <circle cx="804" cy="458" r="10" fill="#ff6538"/>
+  <text x="828" y="454" fill="#ffffff" font-family="sans-serif" font-weight="600" font-size="16">Worker &amp; Event Bus</text>
+  <text x="828" y="476" fill="#94a3b8" font-family="monospace" font-size="12">Go + Node.js + Redis Streams</text>
+
+  <line x1="925" y1="492" x2="925" y2="528" stroke="#207a35" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="772" y="528" width="306" height="68" rx="12" fill="#0b1623" stroke="#207a35" stroke-width="1.5"/>
+  <circle cx="804" cy="562" r="10" fill="#207a35"/>
+  <text x="828" y="558" fill="#ffffff" font-family="sans-serif" font-weight="600" font-size="16">PostgreSQL Cluster</text>
+  <text x="828" y="580" fill="#94a3b8" font-family="monospace" font-size="12">Encrypted • Multi-AZ Replicated</text>
+
+  <!-- Performance Bars -->
+  <text x="772" y="642" fill="#cbd5e1" font-family="monospace" font-size="13">THROUGHPUT &amp; TEST COVERAGE</text>
+  <rect x="772" y="660" width="306" height="12" rx="6" fill="#0b1623"/>
+  <rect x="772" y="660" width="275" height="12" rx="6" fill="url(#blueBar)"/>
+  <rect x="772" y="688" width="306" height="12" rx="6" fill="#0b1623"/>
+  <rect x="772" y="688" width="250" height="12" rx="6" fill="#207a35"/>
+  <rect x="772" y="716" width="306" height="12" rx="6" fill="#0b1623"/>
+  <rect x="772" y="716" width="220" height="12" rx="6" fill="#ff6538"/>
+  <text x="772" y="762" fill="#64748b" font-family="monospace" font-size="12">W-LAB ENGINEERING VISUAL — REPLACEABLE SLOT</text>
+</svg>

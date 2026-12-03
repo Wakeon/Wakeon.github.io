@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n-title="case.title">Études de cas | W-LAB Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo"><img src="../assets/images/logo-wakeon.png" alt="Wakeon Logo" class="brand-logo-img"/><span>WAKEON-LAB<span class="brand-sub" data-i18n="brand.sub">IT Engineer &amp; Studio</span></span></a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="../index.html" class="nav-link" data-i18n="nav.home">Accueil</a>
+        <a href="./about.html" class="nav-link" data-i18n="nav.about">À propos</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false"><span data-i18n="nav.domains">Expertises</span><span>▾</span></button>
+          <div class="nav-dropdown-menu">
+            <a href="./infographie.html" class="dropdown-item"><span class="dot dot--orange"></span><span data-i18n="nav.infographie">Infographie &amp; Design</span></a>
+            <a href="./programmation.html" class="dropdown-item"><span class="dot dot--blue"></span><span data-i18n="nav.programmation">Programmation</span></a>
+            <a href="./securite.html" class="dropdown-item"><span class="dot dot--green"></span><span data-i18n="nav.securite">Cybersécurité</span></a>
+            <a href="./entrepreneuriat.html" class="dropdown-item"><span class="dot dot--orange"></span><span data-i18n="nav.entrepreneuriat">Entrepreneuriat</span></a>
+            <a href="./it-engineering.html" class="dropdown-item"><span class="dot dot--blue"></span><span data-i18n="nav.it">IT Engineer &amp; Cloud</span></a>
+          </div>
+        </div>
+        <a href="./projects.html" class="nav-link" data-i18n="nav.projects">Projets</a>
+        <a href="./case-study.html" class="nav-link active" data-i18n="nav.cases">Études de cas</a>
+        <a href="./services.html" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="./tarifs.html" class="nav-link" data-i18n="nav.pricing">Tarifs</a>
+        <a href="./contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="./contact.html" class="btn btn--primary btn--sm" data-i18n="nav.cta">Démarrer un projet</a>
+        <button type="button" id="mobileMenuToggle" class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileNavDrawer" class="mobile-nav">
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label" data-i18n="nav.mobile.main">Navigation</span>
+      <a href="../index.html" data-i18n="nav.home">Accueil</a>
+      <a href="./about.html" data-i18n="nav.about">À propos</a>
+      <a href="./projects.html" data-i18n="nav.projects">Projets</a>
+      <a href="./case-study.html" class="active" data-i18n="nav.cases">Études de cas</a>
+      <a href="./services.html" data-i18n="nav.services">Services</a>
+      <a href="./tarifs.html" data-i18n="nav.pricing">Tarifs</a>
+      <a href="./contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label" data-i18n="nav.mobile.domains">5 Pôles d'expertise</span>
+      <a href="./infographie.html"><span class="dot dot--orange"></span><span data-i18n="nav.infographie">Infographie &amp; Design</span></a>
+      <a href="./programmation.html"><span class="dot dot--blue"></span><span data-i18n="nav.programmation">Programmation</span></a>
+      <a href="./securite.html"><span class="dot dot--green"></span><span data-i18n="nav.securite">Cybersécurité</span></a>
+      <a href="./entrepreneuriat.html"><span class="dot dot--orange"></span><span data-i18n="nav.entrepreneuriat">Entrepreneuriat</span></a>
+      <a href="./it-engineering.html"><span class="dot dot--blue"></span><span data-i18n="nav.it">IT Engineer &amp; Cloud</span></a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-banner page-banner--green">
+      <div class="container page-banner-grid">
+        <div>
+          <div class="breadcrumb"><a href="../index.html" data-i18n="nav.home">Accueil</a><span>/</span><span data-i18n="nav.cases">Études de cas</span></div>
+          <span class="eyebrow eyebrow--green" data-i18n="case.eyebrow">Analyse Approfondie</span>
+          <h1 data-i18n="case.h1">Étude de cas : Plateforme Cloud Sécurisée &amp; Identité de Marque</h1>
+          <p data-i18n="case.lead">Comment les 5 domaines IT ont collaboré sur un projet réel : de la stratégie entrepreneuriale jusqu'à l'exploitation serveur.</p>
+          <div class="tag-list" style="margin-top: 20px;">
+            <span class="tag" data-i18n="case.meta.client">Secteur : Services Financiers &amp; Tech B2B</span>
+            <span class="tag" data-i18n="case.meta.dur">Durée : 12 semaines</span>
+            <span class="tag" data-i18n="case.meta.role">Rôle : Lead IT Engineer, Sécurité &amp; Design</span>
+          </div>
+        </div>
+        <div>
+          <figure class="photo-frame">
+            <div class="photo-frame__media ratio-16x10">
+              <img src="../assets/images/project-showcase.svg" alt="Interface finale de la plateforme en production"/>
+              
+            </div>
+            <figcaption class="photo-frame__caption">
+              <span data-i18n="case.photo.cap">Interface finale de la plateforme en production</span>
+              <span class="photo-frame__dimensions">16:10 • 1200×750</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card card--border-orange">
+          <h2 class="card-title" data-i18n="case.s1.title">1. Le Défi Entrepreneurial &amp; Produit</h2>
+          <p class="card-text" data-i18n="case.s1.desc">Le client devait lancer un portail B2B fiable capable de convaincre des partenaires exigeants tout en maîtrisant son budget initial d'infrastructure.</p>
+        </article>
+        <article class="card card--border-orange">
+          <h2 class="card-title" data-i18n="case.s2.title">2. Infographie &amp; Design d'Interface</h2>
+          <p class="card-text" data-i18n="case.s2.desc">Création d'une identité visuelle claire autour du bleu technologique, d'accents orange pour les actions critiques et du vert pour les indicateurs de conformité.</p>
+        </article>
+        <article class="card card--border-blue">
+          <h2 class="card-title" data-i18n="case.s3.title">3. Programmation &amp; API</h2>
+          <p class="card-text" data-i18n="case.s3.desc">Développement d'un frontend modulaire et d'une API FastAPI asynchrone avec validation stricte des schémas et cache Redis.</p>
+        </article>
+        <article class="card card--border-green">
+          <h2 class="card-title" data-i18n="case.s4.title">4. Cybersécurité &amp; IT Engineering</h2>
+          <p class="card-text" data-i18n="case.s4.desc">Conteneurisation Docker durcie, TLS 1.3 strict, pare-feu applicatif, sauvegardes quotidiennes chiffrées et supervision Prometheus.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container">
+        <h2 class="section-title" style="margin-bottom: 32px;" data-i18n="case.results.title">Résultats Mesurables</h2>
+        <div class="grid-3">
+          <div class="card card--border-blue">
+            <div class="metric-value text-blue" style="font-size: 2.6rem;" data-i18n="case.r1.v">-62%</div>
+            <p class="card-text" data-i18n="case.r1.l">Temps de déploiement grâce à la CI/CD</p>
+          </div>
+          <div class="card card--border-green">
+            <div class="metric-value text-green" style="font-size: 2.6rem;" data-i18n="case.r2.v">0</div>
+            <p class="card-text" data-i18n="case.r2.l">Vulnérabilité critique au pentest final</p>
+          </div>
+          <div class="card card--border-orange">
+            <div class="metric-value text-orange" style="font-size: 2.6rem;" data-i18n="case.r3.v">99.96%</div>
+            <p class="card-text" data-i18n="case.r3.l">Disponibilité mesurée sur 12 mois</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 14px;"><img src="../assets/images/logo-wakeon.png" alt="Wakeon Logo" class="brand-logo-img"/><span>WAKEON-LAB</span></a>
+          <p style="font-size: 0.92rem; max-width: 340px;" data-i18n="footer.desc">Portfolio professionnel pluridisciplinaire unissant ingénierie IT, cybersécurité, développement logiciel, infographie stratégique et entrepreneuriat technologique.</p>
+        </div>
+        <div>
+          <h4 class="footer-title" data-i18n="footer.col.nav">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="./about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="./projects.html" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="./case-study.html" data-i18n="nav.cases">Études de cas</a></li>
+            <li><a href="./services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="./tarifs.html" data-i18n="nav.pricing">Tarifs</a></li>
+            <li><a href="./contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title" data-i18n="footer.col.domains">Domaines IT</h4>
+          <ul class="footer-links">
+            <li><a href="./infographie.html" data-i18n="nav.infographie">Infographie &amp; Design</a></li>
+            <li><a href="./programmation.html" data-i18n="nav.programmation">Programmation</a></li>
+            <li><a href="./securite.html" data-i18n="nav.securite">Cybersécurité</a></li>
+            <li><a href="./entrepreneuriat.html" data-i18n="nav.entrepreneuriat">Entrepreneuriat</a></li>
+            <li><a href="./it-engineering.html" data-i18n="nav.it">IT Engineer &amp; Cloud</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title" data-i18n="footer.col.contact">Disponibilité</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 12px;" data-i18n="footer.availability">Disponible pour missions de conseil, audits de sécurité, architecture Cloud et direction créative.</p>
+          <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary);" data-i18n="footer.location">Remote &amp; International — Paris / Kigali / Bruxelles</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 W-LAB. Tous droits réservés.</span>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/translations.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

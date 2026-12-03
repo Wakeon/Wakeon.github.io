@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n-title="home.title">W-LAB | Portfolio Professionnel — IT Engineer, Sécurité, Code & Design</title>
+  <meta name="description" content="Portfolio professionnel pluridisciplinaire : IT Engineer, Cybersécurité, Programmation Full-Stack, Infographie et Entrepreneuriat Tech." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="./assets/images/logo-wakeon.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">
+        <img src="./assets/images/logo-wakeon.png" alt="Wakeon Logo" class="brand-logo-img"/>
+        <span>
+          WAKEON-LAB
+          <span class="brand-sub" data-i18n="brand.sub">IT Engineer &amp; Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="./index.html" class="nav-link active" data-i18n="nav.home">Accueil</a>
+        <a href="./pages/about.html" class="nav-link" data-i18n="nav.about">À propos</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false">
+            <span data-i18n="nav.domains">Expertises</span>
+            <span>▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="./pages/infographie.html" class="dropdown-item"><span class="dot dot--orange"></span><span data-i18n="nav.infographie">Infographie &amp; Design</span></a>
+            <a href="./pages/programmation.html" class="dropdown-item"><span class="dot dot--blue"></span><span data-i18n="nav.programmation">Programmation</span></a>
+            <a href="./pages/securite.html" class="dropdown-item"><span class="dot dot--green"></span><span data-i18n="nav.securite">Cybersécurité</span></a>
+            <a href="./pages/entrepreneuriat.html" class="dropdown-item"><span class="dot dot--orange"></span><span data-i18n="nav.entrepreneuriat">Entrepreneuriat</span></a>
+            <a href="./pages/it-engineering.html" class="dropdown-item"><span class="dot dot--blue"></span><span data-i18n="nav.it">IT Engineer &amp; Cloud</span></a>
+          </div>
+        </div>
+        <a href="./pages/projects.html" class="nav-link" data-i18n="nav.projects">Projets</a>
+        <a href="./pages/case-study.html" class="nav-link" data-i18n="nav.cases">Études de cas</a>
+        <a href="./pages/services.html" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="./pages/tarifs.html" class="nav-link" data-i18n="nav.pricing">Tarifs</a>
+        <a href="./pages/contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="./pages/contact.html" class="btn btn--primary btn--sm" data-i18n="nav.cta">Démarrer un projet</a>
+        <button type="button" id="mobileMenuToggle" class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileNavDrawer" class="mobile-nav">
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label" data-i18n="nav.mobile.main">Navigation</span>
+      <a href="./index.html" class="active" data-i18n="nav.home">Accueil</a>
+      <a href="./pages/about.html" data-i18n="nav.about">À propos</a>
+      <a href="./pages/projects.html" data-i18n="nav.projects">Projets</a>
+      <a href="./pages/case-study.html" data-i18n="nav.cases">Études de cas</a>
+      <a href="./pages/services.html" data-i18n="nav.services">Services</a>
+      <a href="./pages/tarifs.html" data-i18n="nav.pricing">Tarifs</a>
+      <a href="./pages/contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label" data-i18n="nav.mobile.domains">5 Pôles d'expertise</span>
+      <a href="./pages/infographie.html"><span class="dot dot--orange"></span><span data-i18n="nav.infographie">Infographie &amp; Design</span></a>
+      <a href="./pages/programmation.html"><span class="dot dot--blue"></span><span data-i18n="nav.programmation">Programmation</span></a>
+      <a href="./pages/securite.html"><span class="dot dot--green"></span><span data-i18n="nav.securite">Cybersécurité</span></a>
+      <a href="./pages/entrepreneuriat.html"><span class="dot dot--orange"></span><span data-i18n="nav.entrepreneuriat">Entrepreneuriat</span></a>
+      <a href="./pages/it-engineering.html"><span class="dot dot--blue"></span><span data-i18n="nav.it">IT Engineer &amp; Cloud</span></a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow eyebrow--blue" data-i18n="home.eyebrow">IT Engineer • Sécurité • Code • Design • Venture</span>
+          <h1 class="hero-title" data-i18n-html="home.hero.title">
+            Concevoir, sécuriser et propulser des <span class="text-blue">systèmes digitaux</span> à fort impact.
+          </h1>
+          <p class="hero-subtitle" data-i18n="home.hero.sub">
+            Ingénieur IT, développeur Full-Stack, spécialiste en cybersécurité, infographiste et entrepreneur tech. J'accompagne les entreprises et fondateurs de la conception visuelle jusqu'au déploiement d'infrastructures résilientes.
+          </p>
+          <div class="hero-actions">
+            <a href="./pages/projects.html" class="btn btn--primary" data-i18n="home.hero.btn1">Explorer les projets</a>
+            <a href="./pages/contact.html" class="btn btn--accent" data-i18n="home.hero.btn2">Prendre contact</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value text-blue" data-i18n="home.m1.val">5 Pôles</div>
+              <div class="metric-label" data-i18n="home.m1.lbl">Compétences complémentaires</div>
+            </div>
+            <div>
+              <div class="metric-value text-orange" data-i18n="home.m2.val">40+ Projets</div>
+              <div class="metric-label" data-i18n="home.m2.lbl">Livrés en production</div>
+            </div>
+            <div>
+              <div class="metric-value text-green" data-i18n="home.m3.val">99.9%</div>
+              <div class="metric-label" data-i18n="home.m3.lbl">Disponibilité &amp; SLA visés</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <figure class="photo-frame">
+            <div class="photo-frame__media ratio-3x4">
+              <img src="./assets/images/profile-hero.jpg" alt="Portrait professionnel W-LAB IT Engineer" />
+              <span class="photo-frame__badge photo-frame__badge--green" data-i18n="home.hero.badge">Profil Principal</span>
+            </div>
+            <figcaption class="photo-frame__caption">
+            <span class="photo-frame__dimensions">3:4 • 900×1200</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Pillars Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow eyebrow--orange" data-i18n="home.pillars.eyebrow">Architecture de compétences</span>
+          <h2 class="section-title" data-i18n="home.pillars.title">Cinq expertises IT réunies sous une même vision</h2>
+          <p class="section-lead" data-i18n="home.pillars.lead">
+            La réussite d'un produit numérique dépend autant de son identité visuelle que de la solidité de son code, de sa sécurité et de son modèle économique.
+          </p>
+        </div>
+
+        <div class="grid-5">
+          <article class="card card--border-orange">
+            <div class="icon-box icon-box--orange">✦</div>
+            <h3 class="card-title" data-i18n="home.p1.title">Infographie &amp; UI</h3>
+            <p class="card-text" data-i18n="home.p1.desc">Identités visuelles, systèmes graphiques, interfaces UI/UX, supports éditoriaux et direction artistique cohérente.</p>
+            <a href="./pages/infographie.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+          </article>
+
+          <article class="card card--border-blue">
+            <div class="icon-box icon-box--blue">&lt;/&gt;</div>
+            <h3 class="card-title" data-i18n="home.p2.title">Programmation</h3>
+            <p class="card-text" data-i18n="home.p2.desc">Applications web &amp; mobiles performantes, APIs robustes, automatisations et architectures logicielles durables.</p>
+            <a href="./pages/programmation.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+          </article>
+
+          <article class="card card--border-green">
+            <div class="icon-box icon-box--green">🛡</div>
+            <h3 class="card-title" data-i18n="home.p3.title">Cybersécurité</h3>
+            <p class="card-text" data-i18n="home.p3.desc">Audits applicatifs, tests d'intrusion, durcissement serveur, Zero Trust et conformité DevSecOps.</p>
+            <a href="./pages/securite.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+          </article>
+
+          <article class="card card--border-orange">
+            <div class="icon-box icon-box--orange">↗</div>
+            <h3 class="card-title" data-i18n="home.p4.title">Entrepreneuriat</h3>
+            <p class="card-text" data-i18n="home.p4.desc">Lancement de produits tech, validation MVP, stratégie de croissance et pilotage d'initiatives digitales.</p>
+            <a href="./pages/entrepreneuriat.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+          </article>
+
+          <article class="card card--border-blue">
+            <div class="icon-box icon-box--blue">⚙</div>
+            <h3 class="card-title" data-i18n="home.p5.title">IT Engineer</h3>
+            <p class="card-text" data-i18n="home.p5.desc">Administration systèmes Linux/Windows, réseaux, virtualisation, Cloud, CI/CD et observabilité 24/7.</p>
+            <a href="./pages/it-engineering.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Structured Photo Gallery -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--green" data-i18n="home.featured.eyebrow">Réalisations sélectionnées</span>
+          <h2 class="section-title" data-i18n="home.featured.title">Galerie structurée &amp; projets phares</h2>
+          <p class="section-lead" data-i18n="home.featured.lead">
+            Chaque visuel est intégré dans un cadre standardisé facilitant le remplacement rapide de vos photographies et captures d'écran.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="project-card">
+            <div class="photo-frame__media ratio-4x3">
+              <img src="./assets/images/domain-it-engineer.jpg" alt="Infrastructure Hybride Haute Disponibilité" />
+              <!-- <span class="photo-frame__slot" data-i18n="slot.it">Emplacement Photo : domain-it-engineer.jpg</span> -->
+              <span class="photo-frame__badge photo-frame__badge--blue" data-i18n="home.f1.tag">IT Engineer &amp; Cloud</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title" data-i18n="home.f1.title">Infrastructure Hybride Haute Disponibilité</h3>
+              <p class="project-card__desc" data-i18n="home.f1.desc">Déploiement d'un cluster multi-nœuds avec sauvegarde chiffrée, monitoring Prometheus/Grafana et bascule automatique.</p>
+              <a href="./pages/it-engineering.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="photo-frame__media ratio-4x3">
+              <img src="./assets/images/domain-infographie.jpg" alt="Système Visuel W-LAB" />
+              <span class="photo-frame__badge photo-frame__badge--orange" data-i18n="home.f2.tag">Infographie &amp; Identité</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title" data-i18n="home.f2.title">Système Visuel &amp; Charte Graphique Wakeon-LAB</h3>
+              <p class="project-card__desc" data-i18n="home.f2.desc">Création complète de l'identité de marque, grilles typographiques, kits réseaux sociaux et composants UI réutilisables.</p>
+              <a href="./pages/infographie.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="photo-frame__media ratio-4x3">
+              <img src="./assets/images/domain-securite.svg" alt="Audit Zero-Trust et Durcissement API" />
+              
+              <span class="photo-frame__badge photo-frame__badge--green" data-i18n="home.f3.tag">Cybersécurité</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title" data-i18n="home.f3.title">Audit Zero-Trust &amp; Durcissement API</h3>
+              <p class="project-card__desc" data-i18n="home.f3.desc">Réduction de la surface d'attaque d'une plateforme fintech : mTLS, pare-feu applicatif et rotation automatisée des clés.</p>
+              <a href="./pages/securite.html" class="card-link" data-i18n="home.pillars.link">Découvrir ce pôle →</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px;">
+          <a href="./pages/projects.html" class="btn btn--primary" data-i18n="home.featured.all">Voir les 6+ projets et filtres</a>
+          <a href="./pages/case-study.html" class="btn btn--outline" data-i18n="home.featured.case">Lire les études de cas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 style="font-size: clamp(1.5rem, 2.8vw, 2.1rem); margin-bottom: 10px;" data-i18n="home.cta.title">
+              Un projet technique, créatif ou entrepreneurial en préparation ?
+            </h2>
+            <p style="color: #cbd5e1; max-width: 600px;" data-i18n="home.cta.desc">
+              Discutons de votre architecture, de votre image de marque ou de la sécurisation de votre système d'information.
+            </p>
+          </div>
+          <a href="./pages/contact.html" class="btn btn--accent" data-i18n="home.cta.btn">Planifier un échange</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 14px;">
+            <img src="./assets/images/logo-wakeon.png" alt="Wakeon Logo" class="brand-logo-img" />
+            <span>WAKEON-LAB</span>
+          </a>
+          <p style="font-size: 0.92rem; max-width: 340px;" data-i18n="footer.desc">
+            Portfolio professionnel pluridisciplinaire unissant ingénierie IT, cybersécurité, développement logiciel, infographie stratégique et entrepreneuriat technologique.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.col.nav">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="./index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="./pages/about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="./pages/projects.html" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="./pages/case-study.html" data-i18n="nav.cases">Études de cas</a></li>
+            <li><a href="./pages/services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="./pages/tarifs.html" data-i18n="nav.pricing">Tarifs</a></li>
+            <li><a href="./pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.col.domains">Domaines IT</h4>
+          <ul class="footer-links">
+            <li><a href="./pages/infographie.html" data-i18n="nav.infographie">Infographie &amp; Design</a></li>
+            <li><a href="./pages/programmation.html" data-i18n="nav.programmation">Programmation</a></li>
+            <li><a href="./pages/securite.html" data-i18n="nav.securite">Cybersécurité</a></li>
+            <li><a href="./pages/entrepreneuriat.html" data-i18n="nav.entrepreneuriat">Entrepreneuriat</a></li>
+            <li><a href="./pages/it-engineering.html" data-i18n="nav.it">IT Engineer &amp; Cloud</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.col.contact">Disponibilité</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 12px;" data-i18n="footer.availability">
+            Disponible pour missions de conseil, audits de sécurité, architecture Cloud et direction créative.
+          </p>
+          <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary);" data-i18n="footer.location">
+            Remote &amp; International — Paris / Kigali / Bruxelles
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 WAKEON-LAB. Tous droits réservés.</span>
+        <!-- <span style="font-family: var(--font-mono); font-size: 0.78rem;" data-i18n="footer.guide">Photos structurées remplaçables dans assets/images/</span> -->
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/translations.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

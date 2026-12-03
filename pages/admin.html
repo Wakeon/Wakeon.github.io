@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Administration | W-LAB</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-wakeon.png" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <main class="admin-page">
+    <div class="container">
+      <a href="../index.html" class="brand-logo admin-brand">
+        <img src="../assets/images/logo-wakeon.png" alt="Wakeon Logo" class="brand-logo-img" />
+        <span>WAKEON-LAB<span class="brand-sub">Administration</span></span>
+      </a>
+
+      <section id="adminLogin" class="card admin-card" aria-labelledby="adminTitle">
+        <h1 id="adminTitle" class="section-title">Espace d’administration</h1>
+        <p class="card-text">Connectez-vous avec le compte administrateur autorisé dans Supabase.</p>
+        <form id="adminLoginForm" class="admin-login-form">
+          <div class="form-group">
+            <label for="adminEmail" class="form-label">Adresse email</label>
+            <input id="adminEmail" name="email" type="email" class="form-control" autocomplete="username" required />
+          </div>
+          <div class="form-group">
+            <label for="adminPassword" class="form-label">Mot de passe</label>
+            <input id="adminPassword" name="password" type="password" class="form-control" autocomplete="current-password" required />
+          </div>
+          <button type="submit" class="btn btn--primary">Se connecter</button>
+        </form>
+        <p id="adminLoginFeedback" class="admin-feedback" role="status" aria-live="polite"></p>
+        <p id="adminConfigNotice" class="gallery-manager__notice">Le backend n’est pas encore configuré. Renseignez l’URL Supabase et la clé publique dans <code>js/backend-config.js</code>.</p>
+      </section>
+
+      <section id="adminDashboard" class="admin-dashboard" hidden>
+        <div class="admin-dashboard__header">
+          <div>
+            <span class="eyebrow eyebrow--blue">W-LAB</span>
+            <h1 class="section-title">Tableau de bord</h1>
+            <p id="adminAccountLabel" class="card-text"></p>
+          </div>
+          <button id="adminLogout" type="button" class="btn btn--outline">Déconnexion</button>
+        </div>
+
+        <section class="card admin-card" aria-labelledby="adminGalleryTitle">
+          <h2 id="adminGalleryTitle" class="card-title">Galerie du portfolio</h2>
+          <p class="card-text">Les images publiées apparaissent sur la page Projets. Format image uniquement, 5 Mo maximum.</p>
+          <form id="adminGalleryForm" class="gallery-upload-form">
+            <div class="form-group">
+              <label for="adminGalleryTitleInput" class="form-label">Titre</label>
+              <input id="adminGalleryTitleInput" type="text" class="form-control" maxlength="100" required />
+            </div>
+            <div class="form-group">
+              <label for="adminGalleryAlt" class="form-label">Texte alternatif</label>
+              <input id="adminGalleryAlt" type="text" class="form-control" maxlength="160" required />
+            </div>
+            <div class="form-group">
+              <label for="adminGalleryCategory" class="form-label">Catégorie</label>
+              <select id="adminGalleryCategory" class="form-control" required>
+                <option value="infographie">Infographie &amp; Design</option>
+                <option value="programmation">Programmation</option>
+                <option value="securite">Cybersécurité</option>
+                <option value="entrepreneuriat">Entrepreneuriat</option>
+                <option value="it">IT Engineer &amp; Cloud</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="adminGalleryFile" class="form-label">Image (JPG, PNG, WebP, GIF)</label>
+              <input id="adminGalleryFile" type="file" class="form-control" accept="image/jpeg,image/png,image/webp,image/gif" required />
+            </div>
+            <label class="form-consent form-group--full">
+              <input id="adminGalleryPublished" type="checkbox" checked />
+              <span>Publier cette image immédiatement</span>
+            </label>
+            <div class="form-group--full admin-form-actions">
+              <button type="submit" class="btn btn--accent">Téléverser l’image</button>
+              <span id="adminGalleryFeedback" class="admin-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div id="adminGalleryItems" class="admin-gallery-list"></div>
+        </section>
+
+        <section class="card admin-card" aria-labelledby="adminCallsTitle">
+          <h2 id="adminCallsTitle" class="card-title">Demandes d’appel</h2>
+          <p id="adminCallsFeedback" class="admin-feedback" role="status" aria-live="polite"></p>
+          <div id="adminCallRequests" class="admin-list"></div>
+        </section>
+
+        <section class="card admin-card" aria-labelledby="adminChatsTitle">
+          <h2 id="adminChatsTitle" class="card-title">Conversations clients</h2>
+          <div class="admin-chat-layout">
+            <div id="adminConversations" class="admin-list" aria-label="Liste des conversations"></div>
+            <section class="admin-chat-panel" aria-label="Messages de la conversation sélectionnée">
+              <div id="adminChatMessages" class="chat-messages" role="log" aria-live="polite"></div>
+              <form id="adminReplyForm" class="chat-compose">
+                <label class="sr-only" for="adminReply">Réponse au client</label>
+                <textarea id="adminReply" rows="3" maxlength="2000" required placeholder="Répondre au client..."></textarea>
+                <div class="chat-compose__actions">
+                  <button id="adminRecordAudio" type="button" class="btn btn--outline btn--sm">Enregistrer un audio</button>
+                  <button type="submit" class="btn btn--primary">Envoyer la réponse</button>
+                </div>
+              </form>
+              <p id="adminChatFeedback" class="admin-feedback" role="status" aria-live="polite"></p>
+            </section>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+  <script src="../js/backend-config.js"></script>
+  <script src="../js/supabase.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

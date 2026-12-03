@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bgProj" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bgProj)"/>
+  <circle cx="1050" cy="120" r="180" fill="#16a6de" opacity="0.14"/>
+  <circle cx="160" cy="640" r="190" fill="#ff6538" opacity="0.12"/>
+
+  <!-- Browser Mockup Window -->
+  <rect x="95" y="75" width="1010" height="600" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="95" y="75" width="1010" height="52" rx="20" fill="#0b1623"/>
+  <rect x="95" y="108" width="1010" height="19" fill="#0b1623"/>
+  <circle cx="136" cy="101" r="7" fill="#ff6538"/>
+  <circle cx="160" cy="101" r="7" fill="#16a6de"/>
+  <circle cx="184" cy="101" r="7" fill="#207a35"/>
+  <rect x="340" y="88" width="520" height="26" rx="13" fill="#172d44"/>
+  <text x="485" y="106" fill="#94a3b8" font-family="monospace" font-size="13">https://portal.w-lab.studio/overview</text>
+
+  <!-- Dashboard Sidebar -->
+  <rect x="95" y="127" width="215" height="548" fill="#f8fafc"/>
+  <rect x="120" y="160" width="150" height="36" rx="8" fill="#16a6de"/>
+  <text x="148" y="183" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="14">W-LAB Cloud</text>
+  <rect x="120" y="220" width="130" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="120" y="252" width="110" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="120" y="284" width="140" height="12" rx="6" fill="#ff6538" opacity="0.75"/>
+  <rect x="120" y="316" width="120" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="120" y="348" width="100" height="12" rx="6" fill="#207a35" opacity="0.75"/>
+
+  <!-- KPI Cards -->
+  <rect x="340" y="160" width="230" height="115" rx="14" fill="#e8f7fd" stroke="#16a6de" stroke-width="1.5"/>
+  <text x="364" y="192" fill="#0e84b3" font-family="monospace" font-size="12" font-weight="700">ACTIVE DEPLOYMENTS</text>
+  <text x="364" y="242" fill="#0f172a" font-family="sans-serif" font-weight="800" font-size="38">148</text>
+
+  <rect x="595" y="160" width="230" height="115" rx="14" fill="#fff0eb" stroke="#ff6538" stroke-width="1.5"/>
+  <text x="619" y="192" fill="#e04d22" font-family="monospace" font-size="12" font-weight="700">BRAND ASSETS</text>
+  <text x="619" y="242" fill="#0f172a" font-family="sans-serif" font-weight="800" font-size="38">320+</text>
+
+  <rect x="850" y="160" width="225" height="115" rx="14" fill="#eaf6ed" stroke="#207a35" stroke-width="1.5"/>
+  <text x="874" y="192" fill="#207a35" font-family="monospace" font-size="12" font-weight="700">SECURITY SLA</text>
+  <text x="874" y="242" fill="#0f172a" font-family="sans-serif" font-weight="800" font-size="38">99.9%</text>
+
+  <!-- Main Chart Area -->
+  <rect x="340" y="302" width="485" height="335" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="368" y="340" fill="#0f172a" font-family="sans-serif" font-weight="700" font-size="18">Traffic, Latency &amp; Security Health</text>
+  <!-- Bar chart -->
+  <rect x="380" y="485" width="34" height="110" rx="6" fill="#16a6de"/>
+  <rect x="435" y="440" width="34" height="155" rx="6" fill="#16a6de"/>
+  <rect x="490" y="410" width="34" height="185" rx="6" fill="#207a35"/>
+  <rect x="545" y="455" width="34" height="140" rx="6" fill="#16a6de"/>
+  <rect x="600" y="385" width="34" height="210" rx="6" fill="#ff6538"/>
+  <rect x="655" y="425" width="34" height="170" rx="6" fill="#16a6de"/>
+  <rect x="710" y="365" width="34" height="230" rx="6" fill="#207a35"/>
+  <line x1="368" y1="596" x2="790" y2="596" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Right Module Card -->
+  <rect x="850" y="302" width="225" height="335" rx="14" fill="#0b1623"/>
+  <text x="874" y="342" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="17">Color System</text>
+  <rect x="874" y="368" width="177" height="58" rx="10" fill="#16a6de"/>
+  <text x="890" y="403" fill="#ffffff" font-family="monospace" font-size="14" font-weight="700">#16a6de Primary</text>
+  <rect x="874" y="442" width="177" height="58" rx="10" fill="#ff6538"/>
+  <text x="890" y="477" fill="#ffffff" font-family="monospace" font-size="14" font-weight="700">#ff6538 Accent</text>
+  <rect x="874" y="516" width="177" height="58" rx="10" fill="#207a35"/>
+  <text x="890" y="551" fill="#ffffff" font-family="monospace" font-size="14" font-weight="700">#207a35 Secondary</text>
+</svg>
